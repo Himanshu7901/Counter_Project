@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Counter Using Html and JS</title>
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      background: #f4f4f9;
+    }
+    .container {
+      text-align: center;
+      background: white;
+      padding: 20px 40px;
+      border-radius: 8px;
+      box-shadow: 0px 0px 10px rgba(0,0,0,0.2);
+    }
+    h1 {
+      margin-bottom: 20px;
+    }
+    .counter {
+      font-size: 2rem;
+      margin: 20px 0;
+    }
+    .error {
+      color: red;
+      font-size: 14px;
+      margin-top: 10px;
+      display: none;
+    }
+    button {
+      padding: 10px 20px;
+      margin: 5px;
+      font-size: 16px;
+      cursor: pointer;
+    }
+    #clearBtn {
+      display: none; /* hidden initially */
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <h1>Counter App</h1>
+    <div class="counter" id="counterValue">0</div>
+    <button id="decrementBtn">Decrement</button>
+    <button id="incrementBtn">Increment</button>
+    <button id="clearBtn">Clear</button>
+    <p id="errorMsg" class="error">❌ Cannot go below 0</p>
+  </div>
+
+  <script src="Project2.js"></script>
+</body>
+</html>
